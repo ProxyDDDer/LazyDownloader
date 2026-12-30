@@ -34,14 +34,20 @@ The choice of quality depends on the selected format.
 -----------------------------
 
 #### Windows
-
+1. Go to [Releases](https://github.com/ProxyDDDer/LazyDownloader/releases)
+2. Install the latest release (`.zip`)
+3. Unzip wherever you want
+4. Run `LazeDownloader.exe`
+5. **Enjoy!!!**
 
 #### Manual
-`git clone <url>
+```bash
+git clone <url>
 cd LazyDownloader
 python -m venv .venv
 .\.venv\Scripts\pip install -r requirements.txt
-.\.venv\Scripts\python main.py`
+.\.venv\Scripts\python main.py
+```
 
 ### AI
 
