@@ -37,7 +37,7 @@ The choice of quality depends on the selected format.
 1. Go to [Releases](https://github.com/ProxyDDDer/LazyDownloader/releases)
 2. Install the latest release (`.zip`)
 3. Unzip wherever you want
-4. Run `LazeDownloader.exe`
+4. Run `LazyDownloader.exe`
 5. **Enjoy!!!**
 
 #### Manual
