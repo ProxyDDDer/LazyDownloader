@@ -1,0 +1,29 @@
+{
+  "errors": {
+    "ffmpeg_miss": "FFmpeg не установлен! Установите его перед использованием {app}",
+    "invalid_url": "Это не похоже на ссылку",
+    "unsupported": "Этот сайт не поддерживается",
+    "unavailable": "Это видео нельзя скачать",
+    "generic": "Что-то пошло не так",
+    "cancelled": "Загрузка отменена"
+  },
+  "search": {
+    "placeholder": "Вставьте ссылку на видео"
+  },
+  "stages": {
+    "probing": "Проверяю ссылку…",
+    "downloading": "Скачиваю…",
+    "processing": "Обрабатываю…",
+    "saved": "Сохранено: {name}"
+  },
+  "card": {
+    "video": "MP4 · видео",
+    "audio": "MP3 · аудио",
+    "best": "Лучшее качество",
+    "height": "{value}p",
+    "bitrate": "{value} кбит/с",
+    "folder": "Папка",
+    "pick_folder": "Выбрать папку",
+    "download": "Скачать"
+  }
+}

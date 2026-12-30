@@ -1,0 +1,29 @@
+{
+  "errors": {
+    "ffmpeg_miss": "FFmpeg is not installed! Please install it before use {app}",
+    "invalid_url": "That doesn't look like a link",
+    "unsupported": "This website isn't supported",
+    "unavailable": "This video can't be downloaded",
+    "generic": "Something went wrong",
+    "cancelled": "Download cancelled"
+  },
+  "search": {
+    "placeholder": "Paste a video link"
+  },
+  "stages": {
+    "probing": "Checking the link…",
+    "downloading": "Downloading…",
+    "processing": "Processing…",
+    "saved": "Saved: {name}"
+  },
+  "card": {
+    "video": "MP4 · video",
+    "audio": "MP3 · audio",
+    "best": "Best quality",
+    "height": "{value}p",
+    "bitrate": "{value} kbps",
+    "folder": "Folder",
+    "pick_folder": "Choose folder",
+    "download": "Download"
+  }
+}

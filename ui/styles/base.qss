@@ -1,0 +1,133 @@
+QWidget {
+    font-family: "Montserrat"
+}
+
+QWidget#MainWindow {
+    background-color: #030303;
+}
+
+QLineEdit#SearchInput {
+    background-color: #0f0f0f;
+    border: none;
+    border-radius: 14px;
+    padding: 0 16px;
+    color: #e4e4e4;
+    font-size: 15px;
+}
+QLineEdit#SearchInput:focus {
+    background-color: #171717;
+}
+
+QWidget#InfoCard {
+    background-color: #0b0b0b;
+    border-radius: 18px;
+}
+
+QLabel#Preview {
+    background-color: #0f0f0f;
+    border-radius: 12px;
+}
+
+QLabel#CardTitle {
+    color: #e4e4e4;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+QLabel#CardMeta {
+    color: #8a8a8a;
+    font-size: 13px;
+}
+
+QLabel#CardMeta[error="true"] {
+    color: #ff7b72;
+}
+
+QComboBox#CardCombo {
+    background-color: #151515;
+    border: none;
+    border-radius: 12px;
+    padding: 8px 12px;
+    color: #dcdcdc;
+    min-height: 20px;
+}
+QComboBox#CardCombo:disabled {
+    color: #5c5c5c;
+}
+QComboBox#CardCombo::drop-down {
+    border: none;
+    width: 22px;
+}
+QComboBox#CardCombo QAbstractItemView {
+    background-color: #151515;
+    border: none;
+    color: #dcdcdc;
+    outline: none;
+    selection-background-color: #232323;
+}
+
+QPushButton#GhostButton {
+    background-color: #151515;
+    border: none;
+    border-radius: 12px;
+    padding: 9px 12px;
+    color: #b9b9b9;
+    text-align: left;
+}
+QPushButton#GhostButton:hover {
+    background-color: #1e1e1e;
+}
+QPushButton#GhostButton:disabled {
+    color: #5c5c5c;
+}
+
+QPushButton#LangButton {
+    background-color: #151515;
+    border: none;
+    border-radius: 10px;
+    color: #8a8a8a;
+    font-size: 11px;
+    font-weight: 600;
+}
+QPushButton#LangButton:hover {
+    background-color: #1e1e1e;
+    color: #dcdcdc;
+}
+
+QPushButton#PrimaryButton {
+    background-color: #4c8dff;
+    border: none;
+    border-radius: 12px;
+    padding: 10px 16px;
+    color: #ffffff;
+    font-weight: 600;
+}
+QPushButton#PrimaryButton:hover {
+    background-color: #5f9bff;
+}
+QPushButton#PrimaryButton:disabled {
+    background-color: #1b2433;
+    color: #5c5c5c;
+}
+
+QProgressBar#CardProgress {
+    background-color: #151515;
+    border: none;
+    border-radius: 4px;
+    max-height: 6px;
+    min-height: 6px;
+}
+QProgressBar#CardProgress::chunk {
+    background-color: #4c8dff;
+    border-radius: 4px;
+}
+
+QLabel#StatusLabel {
+    color: #8a8a8a;
+    font-size: 15px;
+}
+
+QLabel#ErrorLabel {
+    color: #ff7b72;
+    font-size: 14px;
+}
